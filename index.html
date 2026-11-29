@@ -2138,7 +2138,7 @@
         <div class="monogram">The Wedding Of</div>
         <h1 class="hero-names script" id="hero-names"><span class="name-part">Harshinlal</span> <span
             class="amp serif">&amp;</span> <span class="name-part">Vinnya</span></h1>
-        <p class="hero-sub">09 &middot; 01 &middot; 2027 &nbsp;&middot;&nbsp; Eramala, Adhiyoor</p>
+        <p class="hero-sub">09 &middot; 01 &middot; 2027</p>
       </div>
       <div class="scroll-cue"><span>Scroll</span><span class="line"></span></div>
     </section>
@@ -2309,8 +2309,18 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--md photo-tile" data-enter="up" data-speed="-0.04"
-              style="--rot:1.9deg;--nudge-y:-6px;--drift-delay:.4s;" onclick="openLightbox(1)">
+            <figure class="photo-card photo-card--lg photo-tile" data-enter="up" data-speed="-0.04"
+              style="--rot:1.9deg;--nudge-y:-6px;--drift-delay:.3s;" onclick="openLightbox(1)">
+              <div class="photo-card__inner">
+                <div class="photo-card__paper">
+                  <img loading="lazy" decoding="async" src="gallery/gallery-06.jpg"
+                    alt="Harshinlal &amp; Vinnya">
+                </div>
+              </div>
+            </figure>
+
+            <figure class="photo-card photo-card--md photo-tile" data-enter="right" data-speed="0.04"
+              style="--rot:-1.5deg;--nudge-y:6px;--drift-delay:.6s;" onclick="openLightbox(2)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-04.jpg"
@@ -2319,8 +2329,18 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--lg photo-tile" data-enter="right" data-speed="0.04"
-              style="--rot:-1.5deg;--nudge-y:10px;--drift-delay:.8s;" onclick="openLightbox(2)">
+            <figure class="photo-card photo-card--md photo-tile" data-enter="left" data-speed="-0.05"
+              style="--rot:2.4deg;--nudge-y:-8px;--drift-delay:.9s;" onclick="openLightbox(3)">
+              <div class="photo-card__inner">
+                <div class="photo-card__paper">
+                  <img loading="lazy" decoding="async" src="gallery/gallery-07.jpg"
+                    alt="Harshinlal &amp; Vinnya">
+                </div>
+              </div>
+            </figure>
+
+            <figure class="photo-card photo-card--lg photo-tile" data-enter="up" data-speed="0.04"
+              style="--rot:-1.8deg;--nudge-y:10px;--drift-delay:1.2s;" onclick="openLightbox(4)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-03.jpg"
@@ -2329,8 +2349,18 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--md photo-tile" data-enter="left" data-speed="-0.05"
-              style="--rot:2.4deg;--nudge-y:-8px;--drift-delay:1.2s;" onclick="openLightbox(3)">
+            <figure class="photo-card photo-card--md photo-tile" data-enter="right" data-speed="-0.04"
+              style="--rot:2.1deg;--nudge-y:-6px;--drift-delay:1.5s;" onclick="openLightbox(5)">
+              <div class="photo-card__inner">
+                <div class="photo-card__paper">
+                  <img loading="lazy" decoding="async" src="gallery/gallery-08.jpg"
+                    alt="Harshinlal &amp; Vinnya">
+                </div>
+              </div>
+            </figure>
+
+            <figure class="photo-card photo-card--sm photo-tile" data-enter="left" data-speed="0.05"
+              style="--rot:-2.0deg;--nudge-y:8px;--drift-delay:1.8s;" onclick="openLightbox(6)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-05.jpg"
@@ -2339,8 +2369,18 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--md photo-tile" data-enter="up" data-speed="0.05"
-              style="--rot:-2.5deg;--nudge-y:10px;--drift-delay:1.6s;" onclick="openLightbox(4)">
+            <figure class="photo-card photo-card--lg photo-tile" data-enter="up" data-speed="-0.05"
+              style="--rot:1.7deg;--nudge-y:-10px;--drift-delay:2.1s;" onclick="openLightbox(7)">
+              <div class="photo-card__inner">
+                <div class="photo-card__paper">
+                  <img loading="lazy" decoding="async" src="gallery/gallery-09.jpg"
+                    alt="Harshinlal &amp; Vinnya">
+                </div>
+              </div>
+            </figure>
+
+            <figure class="photo-card photo-card--md photo-tile" data-enter="right" data-speed="0.05"
+              style="--rot:-2.5deg;--nudge-y:10px;--drift-delay:2.4s;" onclick="openLightbox(8)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-02.jpg"
@@ -2502,7 +2542,10 @@
       <rect x="14" y="4" width="4" height="16"></rect>
     </svg>
   </button>
-  <audio id="bg-music" loop src="music.webm"></audio>
+  <audio id="bg-music" loop preload="auto">
+    <source src="music.webm" type="audio/webm">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
