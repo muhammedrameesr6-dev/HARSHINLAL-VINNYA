@@ -2472,9 +2472,20 @@
         <div class="rsvp-success" id="rsvp-success">
           <div style="font-size:34px;">🌸</div>
           <p style="margin-top:8px;">Thank you! Your RSVP has been saved.</p>
+          <div id="rsvp-wa-container"></div>
         </div>
         <p class="rsvp-note">Your response is recorded straight away. For anything urgent, feel free to reach out
           directly too.</p>
+        <div class="rsvp-contact-actions" style="margin-top:16px;text-align:center;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;">
+          <a href="tel:+918943233742" class="btn" style="padding:8px 16px;font-size:12px;border-radius:20px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Call +91 8943233742</span>
+          </a>
+          <a href="https://wa.me/918943233742" target="_blank" rel="noopener noreferrer" class="btn" style="padding:8px 16px;font-size:12px;border-radius:20px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;background:#25D366;color:#ffffff;border-color:#25D366;">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.969.586 1.761.88 2.796.88 3.182 0 5.768-2.587 5.768-5.766.001-3.187-2.575-5.766-5.768-5.766zm9.965 5.765c-.002 5.518-4.49 10.007-10.007 10.007-1.748 0-3.411-.462-4.887-1.309l-5.425 1.423 1.448-5.285c-.93-1.528-1.428-3.3-1.428-5.136.002-5.519 4.491-10.007 10.007-10.007 5.519 0 10.007 4.488 10.007 10.007z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -2490,6 +2501,12 @@
         <h2 class="serif">Join Us On Our Special Day</h2>
         <div class="best">Best Regards</div>
         <div class="fnames script">Harshinlal &amp; Vinnya</div>
+        <div class="footer-contact" style="margin-top:16px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;font-size:13px;color:rgba(255,253,248,0.9);">
+          <span>Contact &amp; RSVP:</span>
+          <a href="tel:+918943233742" style="color:var(--gold,#d4af37);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:5px;">📞 +91 8943233742</a>
+          <span style="opacity:0.4;">|</span>
+          <a href="https://wa.me/918943233742" target="_blank" rel="noopener noreferrer" style="color:#25D366;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;gap:5px;">💬 WhatsApp</a>
+        </div>
         <div class="footer-actions">
           <!--
         <button class="btn" onclick="backToTop()">↑ Back To Top</button>
@@ -3066,6 +3083,13 @@ END:VCALENDAR`;
       const finishUp = () => {
         form.style.display = 'none';
         document.getElementById('rsvp-success').classList.add('show');
+        const waContainer = document.getElementById('rsvp-wa-container');
+        if (waContainer) {
+          const statusText = entry.attending === 'yes' ? 'Yes, Count me in!' : 'Sending my love';
+          const msgText = entry.message ? `\nMessage: ${entry.message}` : '';
+          const waMsg = encodeURIComponent(`*Wedding RSVP - Harshinlal & Vinnya*\n\nName: ${entry.name}\nPhone: ${entry.phone}\nGuests: ${entry.guests}\nAttending: ${statusText}${msgText}`);
+          waContainer.innerHTML = `<a href="https://wa.me/918943233742?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="btn" style="background:#25D366;color:#fff;border-color:#25D366;display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:20px;text-decoration:none;font-size:13px;margin-top:14px;font-weight:500;"><span>💬 Send RSVP via WhatsApp (+91 8943233742)</span></a>`;
+        }
       };
 
       if (!RSVP_ENDPOINT || RSVP_ENDPOINT.indexOf('PASTE_YOUR') === 0) {
