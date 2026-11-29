@@ -2111,7 +2111,7 @@
 
   <!-- ============ INTRO VIDEO (UNCHANGED) ============ -->
   <div id="intro-screen">
-    <video id="intro-video" src="intro.mp4" autoplay muted playsinline></video>
+    <video id="intro-video" src="intro.mp4?v=3" autoplay muted playsinline></video>
     <div id="intro-tap"></div>
     <button id="open-invitation">Open Invitation</button>
   </div>
@@ -2299,7 +2299,7 @@
           </div>
 
           <div class="photo-wall" id="photoWall" aria-label="Wedding photographs">
-            <figure class="photo-card photo-card--md photo-tile" data-enter="left" data-speed="0.05"
+            <figure class="photo-card photo-card--lg photo-tile" data-enter="left" data-speed="0.05"
               style="--rot:-2.2deg;--nudge-y:8px;--drift-delay:0s;" onclick="openLightbox(0)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
@@ -2309,7 +2309,7 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--lg photo-tile" data-enter="up" data-speed="-0.04"
+            <figure class="photo-card photo-card--md photo-tile" data-enter="up" data-speed="-0.04"
               style="--rot:1.9deg;--nudge-y:-6px;--drift-delay:.3s;" onclick="openLightbox(1)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
@@ -2319,18 +2319,8 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--md photo-tile" data-enter="right" data-speed="0.04"
-              style="--rot:-1.5deg;--nudge-y:6px;--drift-delay:.6s;" onclick="openLightbox(2)">
-              <div class="photo-card__inner">
-                <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="gallery/gallery-04.jpg"
-                    alt="Vinnya Vijayan">
-                </div>
-              </div>
-            </figure>
-
             <figure class="photo-card photo-card--md photo-tile" data-enter="left" data-speed="-0.05"
-              style="--rot:2.4deg;--nudge-y:-8px;--drift-delay:.9s;" onclick="openLightbox(3)">
+              style="--rot:2.4deg;--nudge-y:-8px;--drift-delay:.6s;" onclick="openLightbox(2)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-07.jpg"
@@ -2339,18 +2329,8 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--lg photo-tile" data-enter="up" data-speed="0.04"
-              style="--rot:-1.8deg;--nudge-y:10px;--drift-delay:1.2s;" onclick="openLightbox(4)">
-              <div class="photo-card__inner">
-                <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="gallery/gallery-03.jpg"
-                    alt="Harshinlal E.K.">
-                </div>
-              </div>
-            </figure>
-
-            <figure class="photo-card photo-card--md photo-tile" data-enter="right" data-speed="-0.04"
-              style="--rot:2.1deg;--nudge-y:-6px;--drift-delay:1.5s;" onclick="openLightbox(5)">
+            <figure class="photo-card photo-card--lg photo-tile" data-enter="right" data-speed="-0.04"
+              style="--rot:2.1deg;--nudge-y:-6px;--drift-delay:.9s;" onclick="openLightbox(3)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-08.jpg"
@@ -2359,18 +2339,8 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--sm photo-tile" data-enter="left" data-speed="0.05"
-              style="--rot:-2.0deg;--nudge-y:8px;--drift-delay:1.8s;" onclick="openLightbox(6)">
-              <div class="photo-card__inner">
-                <div class="photo-card__paper">
-                  <img loading="lazy" decoding="async" src="gallery/gallery-05.jpg"
-                    alt="Vinnya Vijayan">
-                </div>
-              </div>
-            </figure>
-
-            <figure class="photo-card photo-card--lg photo-tile" data-enter="up" data-speed="-0.05"
-              style="--rot:1.7deg;--nudge-y:-10px;--drift-delay:2.1s;" onclick="openLightbox(7)">
+            <figure class="photo-card photo-card--md photo-tile" data-enter="up" data-speed="-0.05"
+              style="--rot:1.7deg;--nudge-y:-10px;--drift-delay:1.2s;" onclick="openLightbox(4)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-09.jpg"
@@ -2379,8 +2349,8 @@
               </div>
             </figure>
 
-            <figure class="photo-card photo-card--md photo-tile" data-enter="right" data-speed="0.05"
-              style="--rot:-2.5deg;--nudge-y:10px;--drift-delay:2.4s;" onclick="openLightbox(8)">
+            <figure class="photo-card photo-card--lg photo-tile" data-enter="right" data-speed="0.05"
+              style="--rot:-2.5deg;--nudge-y:10px;--drift-delay:1.5s;" onclick="openLightbox(5)">
               <div class="photo-card__inner">
                 <div class="photo-card__paper">
                   <img loading="lazy" decoding="async" src="gallery/gallery-02.jpg"
@@ -2543,8 +2513,8 @@
     </svg>
   </button>
   <audio id="bg-music" loop preload="auto">
-    <source src="music.webm" type="audio/webm">
-    <source src="music.mp3" type="audio/mpeg">
+    <source src="music.webm?v=3" type="audio/webm">
+    <source src="music.mp3?v=3" type="audio/mpeg">
   </audio>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
